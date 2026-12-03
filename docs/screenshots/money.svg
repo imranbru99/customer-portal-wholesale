@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f7fb"/>
+<rect x="0" y="0" width="1440" height="120" rx="0" fill="#7c2d12"/>
+<text x="40" y="54" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" text-anchor="start">Umberbarn</text>
+<text x="40" y="88" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">Currency · EUR</text>
+<text x="1400" y="72" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="end">€20,316</text>
+<rect x="40" y="156" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="192" r="8" fill="#7c2d12"/>
+<text x="96" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Clara Vogel</text>
+<text x="96" y="210" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Allocated</text>
+<text x="900" y="198" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€805</text>
+<rect x="40" y="244" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="280" r="8" fill="#7c2d12"/>
+<text x="96" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Soren Novak</text>
+<text x="96" y="298" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Short</text>
+<text x="900" y="286" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="288" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€829</text>
+<rect x="40" y="332" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="368" r="8" fill="#7c2d12"/>
+<text x="96" y="364" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Petra Vogel</text>
+<text x="96" y="386" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Shipped</text>
+<text x="900" y="374" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="376" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€853</text>
+<rect x="40" y="420" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="456" r="8" fill="#7c2d12"/>
+<text x="96" y="452" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Nolan Novak</text>
+<text x="96" y="474" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Held</text>
+<text x="900" y="462" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="464" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€877</text>
+<rect x="40" y="508" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="544" r="8" fill="#7c2d12"/>
+<text x="96" y="540" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Elena Vogel</text>
+<text x="96" y="562" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Allocated</text>
+<text x="900" y="550" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="552" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€783</text>
+<rect x="40" y="596" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="632" r="8" fill="#7c2d12"/>
+<text x="96" y="628" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Jonas Novak</text>
+<text x="96" y="650" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Short</text>
+<text x="900" y="638" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="640" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€807</text>
+<rect x="40" y="684" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="720" r="8" fill="#7c2d12"/>
+<text x="96" y="716" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Ines Vogel</text>
+<text x="96" y="738" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Shipped</text>
+<text x="900" y="726" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="728" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€831</text>
+<rect x="40" y="772" width="1360" height="72" rx="16" fill="#ffffff"/>
+<circle cx="72" cy="808" r="8" fill="#7c2d12"/>
+<text x="96" y="804" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Hugo Novak</text>
+<text x="96" y="826" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Held</text>
+<text x="900" y="814" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Berlin</text>
+<text x="1368" y="816" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">€855</text>
+</svg>

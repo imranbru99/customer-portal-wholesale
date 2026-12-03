@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f7fb"/>
+<rect x="0" y="0" width="1440" height="88" rx="0" fill="#7c2d12"/>
+<text x="40" y="54" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" text-anchor="start">Umberbarn</text>
+<text x="1100" y="54" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="end">Order number</text>
+<rect x="48" y="124" width="860" height="728" rx="24" fill="#ffffff"/>
+<text x="80" y="176" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">New order number</text>
+<text x="80" y="218" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="start">Elena Vogel</text>
+<text x="80" y="270" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">ORDER NUMBER</text>
+<rect x="80" y="282" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="312" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">Customer Portal Wholesale</text>
+<text x="80" y="358" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">PERSON</text>
+<rect x="80" y="370" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="400" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">Elena Vogel</text>
+<text x="80" y="446" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">CITY</text>
+<rect x="80" y="458" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="488" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">Berlin, Germany</text>
+<text x="80" y="534" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">AMOUNT</text>
+<rect x="80" y="546" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="576" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">€783</text>
+<text x="80" y="622" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">STATE</text>
+<rect x="80" y="634" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="664" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">Allocated</text>
+<text x="80" y="710" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="start">TAX</text>
+<rect x="80" y="722" width="780" height="48" rx="12" fill="#f5f7fb"/>
+<text x="98" y="752" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="600" text-anchor="start">MwSt 19%</text>
+<rect x="936" y="124" width="456" height="728" rx="24" fill="#ffffff"/>
+<text x="964" y="176" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Also on this book</text>
+<rect x="964" y="220" width="400" height="100" rx="16" fill="#efe6e3"/>
+<text x="984" y="256" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Elena Vogel</text>
+<text x="984" y="284" fill="#7c2d12" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="start">€783</text>
+<text x="984" y="306" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Allocated</text>
+<rect x="964" y="340" width="400" height="100" rx="16" fill="#efe6e3"/>
+<text x="984" y="376" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Jonas Novak</text>
+<text x="984" y="404" fill="#7c2d12" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="start">€807</text>
+<text x="984" y="426" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Short</text>
+<rect x="964" y="460" width="400" height="100" rx="16" fill="#efe6e3"/>
+<text x="984" y="496" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Ines Vogel</text>
+<text x="984" y="524" fill="#7c2d12" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="start">€831</text>
+<text x="984" y="546" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Shipped</text>
+<rect x="964" y="580" width="400" height="100" rx="16" fill="#efe6e3"/>
+<text x="984" y="616" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hugo Novak</text>
+<text x="984" y="644" fill="#7c2d12" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="start">€855</text>
+<text x="984" y="666" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Held</text>
+</svg>
